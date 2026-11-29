@@ -285,6 +285,7 @@ Autonomous and agentic assistants that can take actions across a WordPress site.
 - [Angie](https://wordpress.org/plugins/angie/) - Elementor's free conversational AI agent built into the WordPress dashboard; understands site architecture, installed plugins, and data via MCP, and takes real action across WooCommerce, Gutenberg, ACF, WS Form, GiveWP, LearnDash, and more. [SDK](https://github.com/elementor/angie-sdk)
 - [SD AI Agent for WordPress](https://github.com/Ultimate-Multisite/superdav-ai-agent) - Universal open-source AI agent that connects to any plugin through the WordPress Abilities API, with agentic tool-calling, RAG, memory, and bring-your-own-key model support.
 - [WP AI Agent](https://github.com/Automattic/wp-ai-agent) - Automattic research plugin exposing a WP-CLI AI agent that runs a ReAct loop over WordPress Abilities, MCP servers, and file-system tools.
+- [WP Agent](https://wpagent.dev/) - Plugin-connected agent that installs plugins, creates content, changes WooCommerce settings and runs scheduled update tasks within permissions set in WordPress, with a site action log.
 
 ## Hosting & Site Builders
 
